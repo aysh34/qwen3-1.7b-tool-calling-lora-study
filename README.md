@@ -18,11 +18,11 @@ Those leaderboard figures describe a separate benchmark. The results below come 
 
 The chart below compares the base model and the LoRA fine-tuned model on 800 unseen prompts. Values and percentage-point changes are shown to one decimal place, as in the chart.
 
-| Metric | Base model | Fine-tuned model | Change |
-| --- | ---: | ---: | ---: |
-| Parse rate | 44.8% | 99.9% | +55.1 points |
-| Tool-name accuracy | 40.6% | 97.1% | +56.5 points |
-| Full call accuracy | 35.5% | 78.6% | +43.1 points |
+| Metric             | Base model | Fine-tuned model |       Change |
+| ------------------ | ---------: | ---------------: | -----------: |
+| Parse rate         |      44.8% |            99.9% | +55.1 points |
+| Tool-name accuracy |      40.6% |            97.1% | +56.5 points |
+| Full call accuracy |      35.5% |            78.6% | +43.1 points |
 
 ![Bar chart comparing Qwen3-1.7B baseline and LoRA fine-tuned results on 800 unseen prompts](results/output.png)
 
@@ -78,4 +78,3 @@ Model weights, adapters, checkpoints, and GGUF exports are not included in this 
 - **Results chart:** `results/output.png` was generated from this project's notebook evaluation.
 
 Check the licenses and redistribution terms for the dataset, base model, and any model artifacts before publishing them.
-"# qwen3-1.7b-tool-calling-lora-study" 
