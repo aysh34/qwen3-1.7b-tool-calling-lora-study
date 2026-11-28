@@ -1,0 +1,29 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local dataset splits
+/data/*.jsonl
+
+# Training runs and model artifacts
+runs/
+checkpoints/
+adapters/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

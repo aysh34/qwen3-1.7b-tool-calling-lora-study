@@ -1,0 +1,27 @@
+# Install a PyTorch build that matches the target GPU/CUDA runtime before these packages.
+# The notebooks target hosted Linux GPU environments such as Google Colab and Kaggle.
+accelerate
+bitsandbytes
+cut-cross-entropy
+datasets==4.3.0
+hf_transfer
+huggingface_hub>=0.34.0
+kagglehub
+matplotlib
+msgspec
+numpy
+pandas
+peft
+protobuf
+PyYAML
+sentencepiece
+structlog
+torchao>=0.16.0
+transformers==4.57.6
+trl==0.22.2
+triton
+tyro
+tqdm
+unsloth
+unsloth_zoo
+xformers
