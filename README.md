@@ -102,6 +102,7 @@ Model weights, adapters, checkpoints, and GGUF exports are not included in this 
 
 ## References and credits
 
+- **Fine-tuned Model:** [qwen3-1.7b-toolcall-lora-gguf](https://huggingface.co/AyshSaleem/qwen3-1.7b-toolcall-lora-gguf)
 - **Base model:** [Qwen3-1.7B model card](https://huggingface.co/Qwen/Qwen3-1.7B). The notebooks load the [Unsloth 4-bit checkpoint](https://huggingface.co/unsloth/Qwen3-1.7B-unsloth-bnb-4bit).
 - **Training data:** [Salesforce xLAM Function Calling 60k dataset](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k). The dataset card links to the [APIGen paper](https://arxiv.org/abs/2406.18518), which describes its data generation and verification pipeline.
 - **Fine-tuning method:** LoRA, introduced in [Hu et al. (2021)](https://arxiv.org/abs/2106.09685), using the [Unsloth library](https://github.com/unslothai/unsloth).
